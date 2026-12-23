@@ -34,6 +34,13 @@
 **KazQAD** is a **Kaz**akh open-domain **Q**uestion **A**nswering **D**ataset
 that can be used in both reading comprehension and full ODQA settings, as well as for information retrieval experiments.
 
+## Baseline IR Models and Reproduction
+
+Baseline IR models and artifacts from the KazQAD paper are available on Hugging Face, along with reproduction code:
+
+- **Models and enhanced retrieval corpus:** https://huggingface.co/searchivarius-tech
+- **Reproduction code:** https://github.com/searchivarius/KazQAD-IR-baselines
+
 ## Data Sources
 - [Kazakh Wikipedia (a dump of 01-Jan-2023)](https://dumps.wikimedia.org/kkwiki)
 - [Google's Natural Questions (NQ)](https://github.com/google-research-datasets/natural-questions)
