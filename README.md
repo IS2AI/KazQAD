@@ -26,7 +26,6 @@
     <p>
         <a href="https://arxiv.org/abs/2404.04487">Paper</a> |
         <a href="data">Data</a> |
-        <a href="baselines">Baselines</a> |
         <a href="https://huggingface.co/datasets/issai/kazqad">HuggingFace</a>
     </p>
 </h4>
